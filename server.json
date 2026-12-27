@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tidyware-app/pairsweep",
+  "title": "PairSweep: duplicate file finder for Mac",
+  "description": "Find duplicate files on a Mac, move extras to the Trash, undo. Free scan; paid after 1 GB cleaned.",
+  "version": "1.0.11",
+  "websiteUrl": "https://tidyware.app/pairsweep/for-ai-agents",
+  "repository": {
+    "url": "https://github.com/tidyware-app/pairsweep-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/tidyware-app/pairsweep-mcp/releases/download/v1.0.11/pairsweep-1.0.11.mcpb",
+      "fileSha256": "33a40a5511e829724b79244363b4d095e2b69069e904675d5b3460ee606ea021",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
